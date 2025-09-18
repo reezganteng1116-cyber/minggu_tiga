@@ -1,0 +1,18 @@
+[
+    {
+        "email": "reeza@example.com",
+        "full_name": "Reeza"
+    },
+    {
+        "email": "admin@example.com",
+        "full_name": "AdminDongo"
+    },
+    {
+        "email": "zachil@example.com",
+        "full_name": "Zachil"
+    },
+    {
+        "email": "zhraa@example.com",
+        "full_name": "Zhraa"
+    }
+]

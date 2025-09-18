@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nama": "Baju Anak",
+    "harga": 75000,
+    "stok": 10
+  },
+  {
+    "id": 2,
+    "nama": "Celana Anak",
+    "harga": 50000,
+    "stok": 15
+  },
+  {
+    "id": 3,
+    "nama": "Sepatu Anak",
+    "harga": 120000,
+    "stok": 5
+  },
+  {
+    "id": 4,
+    "nama": "Topi Anak",
+    "harga": 30000,
+    "stok": 20
+  },
+  {
+    "id": 5,
+    "nama": "Tas Anak",
+    "harga": 90000,
+    "stok": 8
+  }
+]

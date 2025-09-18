@@ -1,0 +1,26 @@
+[
+  {
+    "username": "reeza",
+    "password": "reeza123",
+    "email": "reeza@example.com",
+    "full_name": "Reeza"
+  },
+  {
+    "username": "admin",
+    "password": "admin123",
+    "email": "admin@example.com",
+    "full_name": "AdminDongo"
+  },
+  {
+    "username": "zachil",
+    "password": "zachil123",
+    "email": "zachil@example.com",
+    "full_name": "Zachil"
+  },
+  {
+    "username": "zhraa",
+    "password": "zhraa123",
+    "email": "zhraa@example.com",
+    "full_name": "Zhraa"
+  }
+]
